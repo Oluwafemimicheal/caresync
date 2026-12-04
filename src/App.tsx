@@ -5,6 +5,7 @@ import Login from "./components/auth/Login";
 import Registration from "./components/auth/Registration";
 import PatientPortal from "./layouts/PaitentPortal";
 import Overview from "./components/patient-dashboard/Overview";
+import BookingAppointment from "./components/patient-dashboard/BookingAppointment";
 
 const App = () => {
   return (
@@ -16,7 +17,7 @@ const App = () => {
 
       <Route element={<PatientPortal />}>
         <Route path="/overview" element={<Overview />} />
-        <Route path="book-appointment" element={<div>Book Appointment</div>} />
+        <Route path="book-appointment" element={<BookingAppointment />} />
         <Route path="appointment" element={<div>Appointment</div>} />
         <Route path="health-records" element={<div>Health Records</div>} />
         <Route path="payments" element={<div>Payments</div>} />

@@ -13,7 +13,7 @@ const PaitentPortal = () => {
           <h2 className="font-semibold text-lg">Patient Portal</h2>
           <BiBell />
         </div>
-        <div className="px-5 py-5 bg-gray-50 h-screen">
+        <div className="px-5 py-5 bg-gray-50 h-screen overflow-y-auto scrollbar-none">
           <Outlet />
         </div>
       </div>
